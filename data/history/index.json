@@ -1,5 +1,12 @@
 [
  {
+  "week": 51,
+  "year": 2026,
+  "file": "2026-w51.json",
+  "offers": 7028,
+  "generated_at": "2026-12-14T21:56:32.342Z"
+ },
+ {
   "week": 50,
   "year": 2026,
   "file": "2026-w50.json",
